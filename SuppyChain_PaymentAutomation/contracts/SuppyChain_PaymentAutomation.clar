@@ -200,7 +200,6 @@
 )
 
 ;; Update order status (for tracking)
-
 (define-public (update-order-status (order-id uint) (new-status uint))
   (let (
     (order (unwrap! (map-get? orders order-id) ERR-ORDER-NOT-FOUND))
