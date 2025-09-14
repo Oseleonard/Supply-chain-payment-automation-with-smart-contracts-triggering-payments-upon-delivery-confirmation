@@ -265,7 +265,6 @@
 )
 
 ;; Internal payment release function
-
 (define-private (release-payment-internal (order-id uint))
   (let (
     (order (unwrap! (map-get? orders order-id) ERR-ORDER-NOT-FOUND))
