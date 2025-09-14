@@ -309,7 +309,6 @@
 )
 
 ;; Dispute resolution - refund to buyer
-
 (define-public (refund-order (order-id uint) (reason (string-ascii 256)))
   (let (
     (order (unwrap! (map-get? orders order-id) ERR-ORDER-NOT-FOUND))
