@@ -296,7 +296,6 @@
 )
 
 ;; Manual payment release by buyer
-
 (define-public (release-payment (order-id uint))
   (let (
     (order (unwrap! (map-get? orders order-id) ERR-ORDER-NOT-FOUND))
