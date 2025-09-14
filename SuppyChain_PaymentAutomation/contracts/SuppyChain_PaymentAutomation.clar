@@ -218,7 +218,6 @@
 )
 
 ;; Delivery confirmation by authorized validators
-
 (define-public (confirm-delivery (order-id uint) (confirmation-data (string-ascii 256)))
   (let (
     (order (unwrap! (map-get? orders order-id) ERR-ORDER-NOT-FOUND))
