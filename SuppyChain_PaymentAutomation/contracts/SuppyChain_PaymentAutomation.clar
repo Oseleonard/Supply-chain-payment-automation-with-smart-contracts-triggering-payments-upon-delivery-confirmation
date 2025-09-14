@@ -175,7 +175,6 @@
     (ok order-id)
   )
 )
-
 ;; Supplier confirms shipment
 
 (define-public (confirm-shipment (order-id uint))
