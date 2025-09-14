@@ -74,7 +74,6 @@
   {order-id: uint, event-type: (string-ascii 20)}
   {timestamp-tx: uint, data: (string-ascii 256)}
 )
-
 ;; Initialize contract with owner as first validator
 (begin
   (map-set authorized-validators tx-sender {authorized: true, validator-type: "contract-owner"})
